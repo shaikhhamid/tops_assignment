@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1 id="boardTitle"></h1>
+    <p id="boardDate"></p>
+    <ul id="noticeList">
+        <li class="urgent">notice 1</li>
+        <li>notice 2</li>
+        <li>notice 3</li>
+    </ul>
+
+    <span id="noticeCount"></span>
+
+    <input id="newNotice" value="Lift maintenance on Sunday 9 AM">
+
+
+    <br /><br /><br />
+    <label>Notice Category:</label>
+
+    <select id="category">
+        <option value="Maintenance">Maintenance</option>
+        <option value="Event">Event</option>
+        <option value="Security">Security</option>
+    </select>
+
+
+    <br /><br /><br />
+    <label>New Notice:</label>
+    <input id="newNotice2" value="">
+
+    <br /><br />
+    <span id="charCount">0</span> characters
+
+    <br /><br /><br />
+    <button id="addBtn">Add Notice</button>
+    <button id="clearBtn">Clear All</button>
+
+    <script src="board.js"></script>
+</body>
+
+</html>
