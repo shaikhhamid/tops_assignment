@@ -1,0 +1,22 @@
+.club-nav {
+    background-color: red;
+}
+
+.club-nav .nav-link {
+    color: white;
+    margin-left: 10px;
+}
+
+.club-nav .nav-link:hover {
+    color: #ffc107;
+}
+
+
+.club-nav .nav-link.active {
+    color: #ffc107;
+    font-weight: bold;
+}
+
+.club-nav .navbar-brand {
+    font-weight: bold;
+}
