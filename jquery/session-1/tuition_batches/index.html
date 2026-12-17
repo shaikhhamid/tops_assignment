@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.1.0.js" integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
+    <script src="'batches.js"></script>
+</head>
+<body>
+
+     <main>
+        <h2>All Available Batches</h2>
+
+        <ul id="batch-list">
+            <li class="batch maths" data-time="evening">Class 9 Maths, 6 PM, ₹800 per month</li>
+            <li class="batch science" data-time="morning">Class 9 Science, 5 PM, ₹900 per month</li>
+            <li class="batch english" data-time="evening">Class 9 English, 7 PM, ₹700 per month</li>
+            <li class="batch maths" data-time="morning">Class 10 Maths, 4 PM, ₹1,000 per month</li>
+            <li class="batch science" data-time="morning">Class 10 Science, 6 PM, ₹1,100 per month</li>
+            <li class="batch english" data-time="morning">Class 10 English, 5 PM, ₹800 per month</li>
+            <li class="batch maths" data-time="evening">Class 8 Maths, 3 PM, ₹750 per month</li>
+            <li class="batch science" data-time="morning">Class 8 Science, 4 PM, ₹850 per month</li>
+        </ul>
+
+        <button type="button" id="show_maths">Show Maths</button>
+        <button type="button" id="show_science">Show Science</button>
+        <button type="button" id="show_english">Show English</button>
+        <button type="button" id="show_all">Show All</button>
+
+        <br><br>
+
+        <button type="button" id="hide_evening">Hide Evening</button>
+        <button type="button" id="reset">Reset</button>
+
+        <br><br>
+
+        <button type="button" id="show_hindi">Show Hindi</button>
+
+        <br><br>
+        <p id="no-batches" style="display: none;">No batches available</p>
+
+    </main>
+    
+</body>
+</html>
