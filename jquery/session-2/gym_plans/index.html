@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.1.0.js"
+        integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
+    <script src="gym_plans.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f4f4f4;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #222;
+        }
+
+        .plans {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h2 {
+            color: #198754;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 25px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        button {
+            background: #198754;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #146c43;
+        }
+
+        ul {
+            text-align: left;
+            margin-top: 20px;
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .benefits {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Gym Membership Plans</h1>
+
+    <div class="plans">
+
+        <div class="card">
+            <h2>Monthly Plan</h2>
+            <p class="price">₹1,200</p>
+
+            <button class="view-btn">View Benefits</button>
+
+            <ul class="benefits">
+                <li>Access to gym equipment</li>
+                <li>Locker facility</li>
+                <li>Basic workout guidance</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Quarterly Plan</h2>
+            <p class="price">₹3,200</p>
+
+            <button class="view-btn">View Benefits</button>
+
+            <ul class="benefits">
+                <li>All monthly plan benefits</li>
+                <li>Personal trainer consultation</li>
+                <li>Group fitness classes</li>
+                <li>Diet guidance</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Yearly Plan</h2>
+            <p class="price">₹10,500</p>
+
+            <button class="view-btn">View Benefits</button>
+
+            <ul class="benefits">
+                <li>All quarterly plan benefits</li>
+                <li>Unlimited gym access</li>
+                <li>Personalized workout plan</li>
+                <li>Monthly fitness assessment</li>
+                <li>Priority trainer support</li>
+            </ul>
+        </div>
+
+    </div>
+
+
+    <div style="text-align: center; margin-top: 30px;">
+
+        <button id="btn_offer">Show Offer</button>
+
+        <div id="offer" style="display: none; background: #fff3cd;
+         padding: 20px; margin-top: 20px; border-radius: 8px;">
+
+            Festive offer: 20% off on the Yearly plan
+
+        </div>
+
+    </div>
+
+
+    <div style="text-align: center; margin-top: 30px;">
+
+        <button id="btn_book_trial">Book Free Trial</button>
+
+        <div id="trial-box" style="display: none;
+         background: #d1e7dd;
+         padding: 20px;
+         margin: 20px auto;
+         max-width: 400px;
+         border-radius: 8px;">
+
+            <h2>Free Gym Trial</h2>
+
+            <p>Free 1-day pass, bring your own towel</p>
+
+            <a href="#" id="close_trial">Close</a>
+
+        </div>
+
+    </div>
+
+
+</body>
+
+</html>
