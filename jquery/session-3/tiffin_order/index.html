@@ -4,10 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.1.0.js" integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
+    <script src="order.js"></script>
 </head>
 <body>
     
-    
+    <select id="plan">
+        <option>---- select plan ----</option>
+        <option value="90"> Veg Lunch ₹90</option>
+        <option value="80"> Veg Dinner ₹80</option>
+        <option value="160"> Full Day ₹160</option>
+    </select>
+
+    <p id="price"></p>
+
+    <br><br>
+
+    <input type="number" id="days" min="1" max="30" placeholder="enter days 1 to 30">
+
+    <p id="total">Total: ₹0</p>
+
+    <br><br>
+
+    <p id="bulk"></p>
+
+    <br><br>
+
+
+    <button id="add-order">Add to Order</button>
+
+    <button id="clear-order">Clear Order</button>
+
+    <br><br>
+    <p id="order-error"></p>
+
+    <h4>Your Order</h4>
+
+    <ul id="order-list" class="list-group">
+    </ul>
 
 </body>
-</html>
+</html>     
