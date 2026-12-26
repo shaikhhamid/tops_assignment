@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.1.0.js"
+        integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
+    <script src="search.js"></script>
+</head>
+
+<body>
+
+    <h2>Search Hardware Products</h2>
+
+    <label>Enter product name</label>
+
+    <input type="text" id="search-box" placeholder="search hammer, drill, paint">
+
+    <ul id="suggestions">
+    </ul>
+
+    <div id="product-card" style="display: none;">
+        <h3 id="product-name"></h3>
+        <p>
+            <strong>Category:</strong>
+            <span id="product-category"></span>
+        </p>
+        <p>
+            <strong>Price:</strong>
+            <span id="product-price"></span>
+        </p>
+    </div>
+
+    <script type="application/json" id="product-data">
+    [
+        {
+            "id": 1,
+            "name": "Claw Hammer",
+            "category": "Hand Tools",
+            "price": 350
+        },
+        {
+            "id": 2,
+            "name": "Screwdriver Set",
+            "category": "Hand Tools",
+            "price": 450
+        },
+        {
+            "id": 3,
+            "name": "Electric Drill Machine",
+            "category": "Power Tools",
+            "price": 2500
+        },
+        {
+            "id": 4,
+            "name": "Measuring Tape",
+            "category": "Measuring Tools",
+            "price": 150
+        },
+        {
+            "id": 5,
+            "name": "Adjustable Wrench",
+            "category": "Hand Tools",
+            "price": 550
+        },
+        {
+            "id": 6,
+            "name": "PVC Pipe",
+            "category": "Plumbing",
+            "price": 300
+        },
+        {
+            "id": 7,
+            "name": "Paint Brush",
+            "category": "Painting",
+            "price": 120
+        },
+        {
+            "id": 8,
+            "name": "Wall Paint Bucket",
+            "category": "Painting",
+            "price": 850
+        },
+        {
+            "id": 9,
+            "name": "LED Bulb",
+            "category": "Electrical",
+            "price": 180
+        },
+        {
+            "id": 10,
+            "name": "Electrical Wire",
+            "category": "Electrical",
+            "price": 650
+        },
+        {
+            "id": 11,
+            "name": "Combination Pliers",
+            "category": "Hand Tools",
+            "price": 280
+        },
+        {
+            "id": 12,
+            "name": "Safety Helmet",
+            "category": "Safety Equipment",
+            "price": 400
+        },
+        {
+            "id": 13,
+            "name": "Door Lock",
+            "category": "Hardware Fittings",
+            "price": 750
+        },
+        {
+            "id": 14,
+            "name": "Angle Grinder",
+            "category": "Power Tools",
+            "price": 3200
+        },
+        {
+            "id": 15,
+            "name": "Steel Nails",
+            "category": "Fasteners",
+            "price": 100
+        }
+    ]
+    </script>
+
+
+</body>
+
+</html>
