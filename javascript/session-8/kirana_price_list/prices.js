@@ -91,10 +91,6 @@ function display() {
 
 }
 
-// button?.addEventListener('click', () => {
-//   console.log('Clicked!');
-// });
-
 additem.addEventListener("click", function() {
     let newitem = {
         name: "Sunflower Oil",

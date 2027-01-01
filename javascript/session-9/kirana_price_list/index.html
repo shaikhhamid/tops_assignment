@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="prices.js" defer></script>
+    <style>
+        body {
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        #priceList {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .card h3 {
+            color: #198754;
+        }
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #dc3545;
+        } 
+    </style>
+    
+</head>
+<body>
+
+    <button id="additem">Add Item</button>
+    <button id="removelast">Remove Last</button>
+
+    <hr>
+
+    <h3>Delete Item by Name</h3>
+
+    <input type="text" id="removename" placeholder="Enter item name">
+
+    <button id="deleteitem">Delete Item</button>
+
+    <p id="message"></p>
+
+    <hr>
+
+    <h3>Update Stock</h3>
+
+    <form id="stockform">
+
+        <label>Item Name:</label>
+        <input type="text" id="stockname" required>
+
+        <br><br>
+
+        <label>New Shelf Quantity:</label>
+        <input type="number" id="shelfquantity" min="0" required>
+
+        <br><br>
+
+        <button type="submit">Update Stock</button>
+
+    </form>
+
+    <p id="stockmessage"></p>
+
+    <hr>
+    
+    <div id="priceList">
+    </div>
+
+</body>
+</html>
