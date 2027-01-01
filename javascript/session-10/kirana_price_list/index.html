@@ -4,11 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <script src="prices.js"></script>
+    <script src="prices.js" defer></script>
+    <style>
+        body {
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        #priceList {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .card h3 {
+            color: #198754;
+        }
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #dc3545;
+        } 
+    </style>
+    
 </head>
 <body>
-    
 
+    
+    <div id="priceList">
+    </div>
+
+
+    <h3 id="basket-total"></h3>
 
 </body>
 </html>
+
