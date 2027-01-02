@@ -4,9 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <script src="checklist.js"></script>
+    <script src="checklist.js" defer></script>
 </head>
 <body>
     
+    <button id="loadbtn">Load Checklist</button>
+
+    <p id="message"></p>
+
+    <form id="taskform">
+        <input type="text" id="tasktitle" placeholder="Enter new task"  required>
+        <button type="submit">Add Task</button>
+    </form>
+
+    <br><br>
+
+    <h3>Filter Tasks</h3>
+
+    <button id="allbtn">All (0)</button>
+    <button id="donebtn">Done (0)</button>
+    <button id="pendingbtn">Pending (0)</button>
+
+    <ul id="checklist"></ul>
+
 </body>
 </html>
